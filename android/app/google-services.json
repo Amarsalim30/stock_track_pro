@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "406779999541",
+    "project_id": "stock-track-pro-ae136",
+    "storage_bucket": "stock-track-pro-ae136.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406779999541:android:4550f221c518292c48887c",
+        "android_client_info": {
+          "package_name": "com.example.stock_track_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACtX6i787QhTanXllIZOoQ9nkuSVKatpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
